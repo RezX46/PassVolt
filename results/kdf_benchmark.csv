@@ -1,0 +1,5 @@
+profile,repetitions,mean_ms,median_ms,stdev_ms,min_ms,max_ms,guesses_per_sec_single_host
+"Argon2id (Low: 19 MiB, t=2, p=1)",10,30.61,29.37,2.41,28.99,35.91,32.67
+"Argon2id (Default: 64 MiB, t=3, p=4)",10,67.03,66.63,2.69,62.01,71.87,14.92
+"Argon2id (High: 128 MiB, t=4, p=4)",10,158.32,157.7,1.78,156.31,160.98,6.32
+PBKDF2-HMAC-SHA256 (600k iter),10,244.9,245.28,2.2,241.25,248.43,4.08

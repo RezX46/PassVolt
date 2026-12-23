@@ -1,0 +1,9 @@
+PassVolt Sample Vault (Non-Sensitive Demo)
+===========================================
+File: examples/sample_vault.vlt
+Demo Master Password: DemoMaster#2026!
+Format: PassVolt-v1 (version 1, revision 3)
+KDF: Argon2id (memory=65536 KiB, time=3, parallelism=4)
+Entries: 2 dummy credentials (Campus Portal, Git Hosting)
+
+Do NOT store real passwords in this demo vault.

@@ -1,0 +1,139 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-20T08:30:31Z",
+    "os": "Windows 11 (10.0.26300)",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 142 Stepping 11, GenuineIntel",
+    "cpu_count_logical": 8,
+    "python_version": "3.14.7",
+    "cryptography_version": "51.0.1",
+    "argon2_cffi_version": "25.1.0"
+  },
+  "kdf_benchmark": [
+    {
+      "profile": "Argon2id (Low: 19 MiB, t=2, p=1)",
+      "repetitions": 10,
+      "mean_ms": 30.61,
+      "median_ms": 29.37,
+      "stdev_ms": 2.41,
+      "min_ms": 28.99,
+      "max_ms": 35.91,
+      "guesses_per_sec_single_host": 32.67
+    },
+    {
+      "profile": "Argon2id (Default: 64 MiB, t=3, p=4)",
+      "repetitions": 10,
+      "mean_ms": 67.03,
+      "median_ms": 66.63,
+      "stdev_ms": 2.69,
+      "min_ms": 62.01,
+      "max_ms": 71.87,
+      "guesses_per_sec_single_host": 14.92
+    },
+    {
+      "profile": "Argon2id (High: 128 MiB, t=4, p=4)",
+      "repetitions": 10,
+      "mean_ms": 158.32,
+      "median_ms": 157.7,
+      "stdev_ms": 1.78,
+      "min_ms": 156.31,
+      "max_ms": 160.98,
+      "guesses_per_sec_single_host": 6.32
+    },
+    {
+      "profile": "PBKDF2-HMAC-SHA256 (600k iter)",
+      "repetitions": 10,
+      "mean_ms": 244.9,
+      "median_ms": 245.28,
+      "stdev_ms": 2.2,
+      "min_ms": 241.25,
+      "max_ms": 248.43,
+      "guesses_per_sec_single_host": 4.08
+    }
+  ],
+  "aead_benchmark": [
+    {
+      "entries": 10,
+      "payload_bytes": 3463,
+      "payload_kb": 3.38,
+      "repetitions": 30,
+      "encrypt_mean_ms": 0.0085,
+      "encrypt_stdev_ms": 0.0029,
+      "decrypt_mean_ms": 0.0071,
+      "decrypt_stdev_ms": 0.0012,
+      "encrypt_throughput_mb_s": 386.87,
+      "decrypt_throughput_mb_s": 466.25
+    },
+    {
+      "entries": 100,
+      "payload_bytes": 34513,
+      "payload_kb": 33.7,
+      "repetitions": 30,
+      "encrypt_mean_ms": 0.0227,
+      "encrypt_stdev_ms": 0.0079,
+      "decrypt_mean_ms": 0.0197,
+      "decrypt_stdev_ms": 0.0039,
+      "encrypt_throughput_mb_s": 1448.26,
+      "decrypt_throughput_mb_s": 1673.03
+    },
+    {
+      "entries": 500,
+      "payload_bytes": 172513,
+      "payload_kb": 168.47,
+      "repetitions": 30,
+      "encrypt_mean_ms": 0.057,
+      "encrypt_stdev_ms": 0.0206,
+      "decrypt_mean_ms": 0.0539,
+      "decrypt_stdev_ms": 0.0137,
+      "encrypt_throughput_mb_s": 2888.87,
+      "decrypt_throughput_mb_s": 3053.47
+    },
+    {
+      "entries": 1000,
+      "payload_bytes": 345013,
+      "payload_kb": 336.93,
+      "repetitions": 30,
+      "encrypt_mean_ms": 0.1474,
+      "encrypt_stdev_ms": 0.0118,
+      "decrypt_mean_ms": 0.1464,
+      "decrypt_stdev_ms": 0.0167,
+      "encrypt_throughput_mb_s": 2231.72,
+      "decrypt_throughput_mb_s": 2247.06
+    },
+    {
+      "entries": 5000,
+      "payload_bytes": 1725013,
+      "payload_kb": 1684.58,
+      "repetitions": 30,
+      "encrypt_mean_ms": 0.9169,
+      "encrypt_stdev_ms": 0.1464,
+      "decrypt_mean_ms": 0.9178,
+      "decrypt_stdev_ms": 0.1969,
+      "encrypt_throughput_mb_s": 1794.21,
+      "decrypt_throughput_mb_s": 1792.35
+    }
+  ],
+  "rewrap_benchmark": [
+    {
+      "entries": 10,
+      "payload_kb": 3.38,
+      "repetitions": 5,
+      "rewrap_mean_ms": 67.98,
+      "rewrap_stdev_ms": 1.84
+    },
+    {
+      "entries": 1000,
+      "payload_kb": 336.93,
+      "repetitions": 5,
+      "rewrap_mean_ms": 64.32,
+      "rewrap_stdev_ms": 1.03
+    },
+    {
+      "entries": 5000,
+      "payload_kb": 1684.58,
+      "repetitions": 5,
+      "rewrap_mean_ms": 65.68,
+      "rewrap_stdev_ms": 0.47
+    }
+  ]
+}

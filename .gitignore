@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+*.key
+*.pem
+*.vlt
+!examples/sample_vault.vlt
+
+# Paper drafts (submitted separately via SPADA, kept local)
+paper/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*.docx

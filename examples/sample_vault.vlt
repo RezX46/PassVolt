@@ -1,0 +1,34 @@
+{
+  "header": {
+    "format": "PassVolt-v1",
+    "version": 1,
+    "revision": 3,
+    "kdf": {
+      "algorithm": "Argon2id",
+      "memory_cost": 65536,
+      "time_cost": 3,
+      "parallelism": 4,
+      "hash_len": 32,
+      "salt": "LnwE/KYZcgBVKm+xfaF5JQ=="
+    },
+    "hkdf": {
+      "algorithm": "HKDF-SHA256",
+      "info": "PassVolt-v1-KEK"
+    },
+    "aead": {
+      "algorithm": "AES-256-GCM",
+      "nonce_bytes": 12,
+      "tag_bytes": 16
+    },
+    "created_at": "2026-12-23T08:14:03Z",
+    "updated_at": "2026-12-23T08:14:03Z"
+  },
+  "wrapped_dek": {
+    "nonce": "gTA8fGmRGR3wz0Vl",
+    "ciphertext": "QAUSgHwS61yXfRo9cKCSQiC1CxHNCLn1Rgw2b7mqTo3C+bJAqXs/LoIvUjvNCdFb"
+  },
+  "payload": {
+    "nonce": "yOiebnc7UN1+j1bR",
+    "ciphertext": "WbhfdsisSlxS9oJJ5Av2F5/kmDiDiX1cTT3VXgTTzWCkwugGQpxC6I5iIMr5S84WVPggDM1F1rSc/p7SF+/9HQWvEV7OQRmJGO+N5tOL2qDiO3jElpE98iAlVDxN/EmXCrCbOJr3z3M570lkP2VgXWSU+bP9y3K/KkeNRRcUgly1viDaZV6Iq1yBmVKGqt2yElnk6YFLjzDOekS9vtCv/xCp9L+OCCSdnSHWcQhotcc2rBbJubSttD/EviKl+ps+V/AYmgwL2V9tiScutonKaY23Tx3XFkiUDC+h+A0XoC591QXFY7Gf8wGJzqCLwgEAFBvdGb2vC1LZPIOfPXFsyxiag9JfEVDF3O7NGuGwNBSlE83VmxS9I8KRPjqZ8ZZcKX65YY3wTDYqJpypHrmbuz5SbvFFuw4Qv9/njMwGe48A5CoTB2qmTOnBwnQd+tYPGRATdY27HUxr7zCcdLew+x1XNN0utepwtYH65mnJ5QXhFN+znWtJXEA+JJ/Ytcmt3gUcPPMy26OewbWpuFbsHa/7094/9lr/Sa3yo+k8uaSVAmA+GfPaiZw9xEcDg7CBUZjFhqffVq/38xrf35VjJzoXKk2vXbwbdlfKtJqthTVxI2d6Itf5QMO64YGt2PDtzLh4OwWK999ckwnZxgWwN32jGJSzXdaQZEcruU5J6tJFL2ZpVyc6lUOwe1N6INH8rqMDaeJ9ZpC2Im1az2T5dPrVzzriKbTlNO1z1BmVRbH87PYgPa95NidiFs8GBWS5HNyXLIwylD/GJPBG1vdfM0P7L2+4fRemwGsDo11C/+V4ee21rPU0l1KoquQGZq1noQ=="
+  }
+}

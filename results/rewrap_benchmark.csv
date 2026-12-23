@@ -1,0 +1,4 @@
+entries,payload_kb,repetitions,rewrap_mean_ms,rewrap_stdev_ms
+10,3.38,5,67.98,1.84
+1000,336.93,5,64.32,1.03
+5000,1684.58,5,65.68,0.47
