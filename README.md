@@ -92,6 +92,8 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+> **Windows PowerShell Note:** If `Activate.ps1` is blocked by the system execution policy, you can either run `.\.venv\Scripts\activate.bat` in Command Prompt or invoke the virtual environment's interpreter directly without activating it (e.g., `.\.venv\Scripts\python.exe -m pip install -r requirements.txt`).
+
 ### Configuration (Optional)
 
 Copy `.env.example` to `.env` if you wish to document local runtime defaults. **Never place real master passwords or private keys in `.env` or commit `.vlt` files containing real credentials.**
@@ -100,8 +102,26 @@ Copy `.env.example` to `.env` if you wish to document local runtime defaults. **
 
 ### Launching the Application
 
+Make sure the virtual environment (`.venv`) is active in your current terminal session before launching (running with the global Python interpreter will raise `ModuleNotFoundError: No module named 'argon2'`):
+
 ```bash
+# Option 1: Activate .venv first (required in each new terminal session)
+# Windows PowerShell:
+.\.venv\Scripts\Activate.ps1
+# Linux / macOS:
+# source .venv/bin/activate
+
 python -m src.main
+```
+
+Or run directly using the virtual environment's Python executable without activating it:
+
+```bash
+# Windows PowerShell / CMD:
+.\.venv\Scripts\python.exe -m src.main
+
+# Linux / macOS:
+./.venv/bin/python -m src.main
 ```
 
 ### Basic Operations
@@ -114,6 +134,8 @@ python -m src.main
 6. **Lock Vault:** Click **Lock** (or **File -> Lock Vault**) to clear the decrypted entries and zeroize the in-memory DEK.
 
 ## 7. Testing and Benchmark Reproduction
+
+Ensure the `.venv` virtual environment is active before running tests or benchmarks (or replace `pytest` / `python` with `.\.venv\Scripts\python.exe -m pytest` / `.\.venv\Scripts\python.exe` on Windows).
 
 ### Run Functional and Security Tests
 
